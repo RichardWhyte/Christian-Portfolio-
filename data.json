@@ -1,0 +1,150 @@
+{
+  "name": "Christian",
+  "tagline": "Audio Engineer / Music Producer",
+  "email": "hello@example.com",
+  "phone": "",
+  "location": "Tampa, FL",
+  "secondary_location": "Atlanta, GA",
+  "availability": "Available for freelance & full-time",
+  "links": {
+    "spotify": "",
+    "soundcloud": "",
+    "linkedin": "",
+    "website": ""
+  },
+  "stats": {
+    "streams": "1M+",
+    "artists": "100+",
+    "years": "6+"
+  },
+  "stats_labels": {
+    "streams": "Independent Streams",
+    "artists": "Artists Engineered",
+    "years": "Years Pro Studio"
+  },
+  "hero_lede": "6+ years engineering records in Tampa and Atlanta. Specialized in tracking, mixing, and mastering for independent artists, with 1M+ streams on my own catalog and 100+ artists engineered across the southeast.",
+  "highlights": [
+    "1M+ streams as independent artist & engineer across digital platforms",
+    "100+ artists engineered across Florida, Georgia, and beyond",
+    "6+ years professional studio experience (assistant + head engineer)"
+  ],
+  "projects": [
+    {
+      "title": "Independent R&B Single",
+      "category": "Mix · Master",
+      "art_label": "Mix · Before/After",
+      "description": "Full mix and master for an independent R&B single. Stems, references, and final WAV/MP3 will be embedded here.",
+      "audio_embed_html": "",
+      "audio_url": ""
+    },
+    {
+      "title": "Church Event — Live Mix",
+      "category": "Live FOH · Recording",
+      "art_label": "Live Recording",
+      "description": "Multi-track live recording and FOH mix from a church event. Multitrack session and reference mix will be embedded here.",
+      "audio_embed_html": "",
+      "audio_url": ""
+    },
+    {
+      "title": "Hip-Hop EP — Production + Mix",
+      "category": "Production · Tracking · Mix",
+      "art_label": "Hip-Hop Production",
+      "description": "Original production, tracking, and mix for a multi-track hip-hop project. Full EP stream will be embedded here.",
+      "audio_embed_html": "",
+      "audio_url": ""
+    },
+    {
+      "title": "Vocal Production Demo Reel",
+      "category": "Editing · Tuning · Comping",
+      "art_label": "Vocal Production",
+      "description": "Composite reel of vocal editing, tuning, and comping work across multiple artists and sessions.",
+      "audio_embed_html": "",
+      "audio_url": ""
+    }
+  ],
+  "experience": [
+    {
+      "when": "2022 — Present",
+      "duration": "2+ years",
+      "role": "Head Engineer",
+      "org": "Studios in Tampa, FL & Atlanta, GA",
+      "org_accent": "Tampa, FL & Atlanta, GA",
+      "bullets": [
+        "Oversaw full studio workflow: session execution, client communication, and equipment upkeep.",
+        "Directed the mix/master pipeline for independent releases across multiple genres.",
+        "Mentored assistant engineers and managed session scheduling."
+      ]
+    },
+    {
+      "when": "2018 — 2022",
+      "duration": "4 years",
+      "role": "Assistant Engineer",
+      "org": "Multiple studios · FL & GA",
+      "org_accent": "FL & GA",
+      "bullets": [
+        "Supported senior engineers on tracking, editing, and mixing sessions.",
+        "Streamlined studio workflows and maintained technical readiness across sessions.",
+        "Developed core competency in mic placement, signal flow, and patchbay routing."
+      ]
+    },
+    {
+      "when": "Ongoing",
+      "duration": "",
+      "role": "Independent Artist & Engineer",
+      "org": "1M+ total streams across platforms",
+      "org_accent": "1M+ total streams across platforms",
+      "bullets": [
+        "Produced, recorded, mixed, and mastered all original releases end-to-end."
+      ]
+    },
+    {
+      "when": "Selected",
+      "duration": "",
+      "role": "Collaborations & Live",
+      "org": "Industry credits & live event engineering",
+      "org_accent": "",
+      "bullets": [
+        "Worked alongside DJ Waffles and Tasha Page-Lockhart.",
+        "Maintained relationships with label A&Rs and artist managers.",
+        "Mixed concerts, open mics, and church events; managed setup, teardown, and on-site troubleshooting."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "DAWs",
+      "body": "Logic Pro, Pro Tools — recording, editing, mixing, mastering workflows, template and routing design."
+    },
+    {
+      "title": "Production",
+      "body": "End-to-end record production: arrangement, tracking, comping, tuning, mix, and master. Comfortable across R&B, hip-hop, gospel, and live band formats."
+    },
+    {
+      "title": "Live",
+      "body": "FOH and monitor mixing for concerts, open mics, and church events. Signal routing, equipment setup/teardown, and on-site troubleshooting."
+    },
+    {
+      "title": "Studio Ops",
+      "body": "Acoustic design input, studio layout planning, and equipment budgeting. Workflow optimization and session documentation."
+    },
+    {
+      "title": "Video / Visuals",
+      "body": "Final Cut Pro and Adobe Photoshop for visual content, cover art, and supporting media."
+    },
+    {
+      "title": "Hardware",
+      "body": "Industry-standard outboard, plugin chains, monitoring environments. Specific gear list to be added."
+    }
+  ],
+  "education": {
+    "credential": "Audio Production Certificate",
+    "school": "American Intercontinental University",
+    "year": "2023",
+    "gpa": "3.0",
+    "details": "Comprehensive program in recording, mixing, mastering, and digital audio workflows."
+  },
+  "branding": {
+    "accent": "#38bdf8",
+    "bg": "#0b1220"
+  }
+}

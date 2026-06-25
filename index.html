@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Christian — Audio Engineer / Music Producer</title>
+<meta name="description" content="Portfolio of Christian, audio engineer and music producer. 6+ years engineering records in Tampa and Atlanta. Specialized in tracking, mixing, and mastering for independent artists, with 1M+ streams on my own catalog and 100+ artists engineered across the southeast." />
+<style>
+  :root {
+    --bg: #0b1220;
+    --bg-elev: #111a2e;
+    --bg-card: #0f172a;
+    --ink: #e6edf6;
+    --ink-muted: #94a3b8;
+    --ink-faint: #64748b;
+    --accent: #38bdf8;
+    --accent-soft: #0ea5e9;
+    --rule: rgba(148, 163, 184, 0.18);
+    --rule-strong: rgba(148, 163, 184, 0.32);
+    --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-display: ui-sans-serif, -apple-system, "Inter", "Segoe UI", sans-serif;
+    --font-mono: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+    --maxw: 1080px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: var(--accent-soft); text-decoration: underline; }
+
+  .container {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- nav ---------- */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(11, 18, 32, 0.85);
+    backdrop-filter: saturate(140%) blur(10px);
+    -webkit-backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+  }
+  .brand {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+  .brand .dot { color: var(--accent); }
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    font-size: 14px;
+    color: var(--ink-muted);
+  }
+  .nav-links a { color: var(--ink-muted); }
+  .nav-links a:hover { color: var(--ink); text-decoration: none; }
+  .nav-cta {
+    padding: 8px 14px;
+    border: 1px solid var(--rule-strong);
+    border-radius: 999px;
+    color: var(--ink) !important;
+    font-size: 13px;
+    transition: border-color 120ms ease, background 120ms ease;
+  }
+  .nav-cta:hover { border-color: var(--accent); background: rgba(56, 189, 248, 0.08); text-decoration: none; }
+  @media (max-width: 640px) {
+    .nav-links .nav-link-hide { display: none; }
+  }
+
+  /* ---------- hero ---------- */
+  .hero {
+    padding: 88px 0 64px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+  }
+  .hero h1 .accent { color: var(--accent); }
+  .hero p.lede {
+    max-width: 56ch;
+    font-size: 18px;
+    color: var(--ink-muted);
+    margin: 0 0 32px;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    color: var(--ink-faint);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  .meta-row .sep { color: var(--ink-faint); opacity: 0.5; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid var(--rule-strong);
+    color: var(--ink);
+    background: transparent;
+    transition: all 120ms ease;
+    cursor: pointer;
+  }
+  .btn:hover { border-color: var(--accent); background: rgba(56, 189, 248, 0.06); text-decoration: none; }
+  .btn.primary {
+    background: var(--accent);
+    color: #0b1220;
+    border-color: var(--accent);
+    font-weight: 600;
+  }
+  .btn.primary:hover { background: var(--accent-soft); border-color: var(--accent-soft); color: #0b1220; }
+
+  /* ---------- stats strip ---------- */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 48px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .stat {
+    border-left: 2px solid var(--accent);
+    padding: 4px 0 4px 18px;
+  }
+  .stat .num {
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  .stat .label {
+    font-size: 13px;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 4px;
+  }
+  @media (max-width: 640px) {
+    .stats { grid-template-columns: 1fr; gap: 20px; }
+  }
+
+  /* ---------- sections ---------- */
+  section.block {
+    padding: 80px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 36px;
+  }
+  .section-head h2 {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .section-head .num {
+    font-family: var(--font-mono);
+    color: var(--accent);
+    font-size: 14px;
+  }
+
+  /* ---------- work / projects grid ---------- */
+  .work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  @media (max-width: 720px) {
+    .work-grid { grid-template-columns: 1fr; }
+  }
+  .work-card {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 160ms ease, transform 160ms ease;
+  }
+  .work-card:hover { border-color: var(--rule-strong); transform: translateY(-2px); }
+  .work-art {
+    aspect-ratio: 16 / 9;
+    background:
+      linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(14, 165, 233, 0.05)),
+      repeating-linear-gradient(90deg, rgba(148, 163, 184, 0.08) 0 1px, transparent 1px 24px),
+      var(--bg-elev);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink-faint);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    position: relative;
+  }
+  .work-art::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(56, 189, 248, 0.18), transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(56, 189, 248, 0.12), transparent 40%);
+  }
+  .work-art .placeholder-label {
+    position: relative;
+    z-index: 1;
+  }
+  .work-body { padding: 20px 22px 22px; }
+  .work-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  .work-meta {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .work-body p {
+    color: var(--ink-muted);
+    font-size: 14px;
+    margin: 0 0 14px;
+  }
+  .audio-slot {
+    margin-top: auto;
+    padding: 10px 12px;
+    background: var(--bg-elev);
+    border: 1px dashed var(--rule-strong);
+    border-radius: 8px;
+    color: var(--ink-faint);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-align: center;
+  }
+  .audio-slot audio {
+    width: 100%;
+    height: 32px;
+  }
+  .audio-slot iframe {
+    width: 100%;
+    height: 120px;
+    border: 0;
+    border-radius: 6px;
+  }
+
+  /* ---------- experience timeline ---------- */
+  .timeline { display: flex; flex-direction: column; gap: 0; }
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 32px;
+    padding: 24px 0;
+    border-top: 1px solid var(--rule);
+  }
+  .timeline-item:last-child { border-bottom: 1px solid var(--rule); }
+  .timeline-when {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--ink-faint);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding-top: 2px;
+  }
+  .timeline-where {
+    color: var(--ink);
+  }
+  .timeline-role {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  .timeline-org {
+    color: var(--ink-muted);
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .timeline-org .accent-text { color: var(--accent); }
+  .timeline-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 14px;
+  }
+  .timeline-bullets li {
+    padding-left: 18px;
+    position: relative;
+    margin-bottom: 4px;
+  }
+  .timeline-bullets li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  @media (max-width: 720px) {
+    .timeline-item { grid-template-columns: 1fr; gap: 8px; }
+  }
+
+  /* ---------- skills ---------- */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  @media (max-width: 720px) { .skills-grid { grid-template-columns: 1fr; } }
+  .skill-card {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 20px 22px;
+  }
+  .skill-card h3 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-family: var(--font-mono);
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .skill-card p {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  /* ---------- contact ---------- */
+  .contact-block {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 32px;
+    align-items: center;
+  }
+  @media (max-width: 720px) {
+    .contact-block { grid-template-columns: 1fr; padding: 28px; }
+  }
+  .contact-block h3 {
+    font-size: 22px;
+    margin: 0 0 8px;
+    font-weight: 600;
+  }
+  .contact-block p { color: var(--ink-muted); margin: 0 0 20px; font-size: 14px; }
+  .contact-links { display: flex; flex-direction: column; gap: 10px; }
+  .contact-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    background: var(--bg-elev);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    color: var(--ink);
+    font-size: 14px;
+    transition: border-color 120ms ease;
+  }
+  .contact-link:hover { border-color: var(--accent); text-decoration: none; }
+  .contact-link .label { color: var(--ink-faint); font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .contact-link .value { font-weight: 500; }
+  .contact-link .arrow { color: var(--accent); }
+
+  /* ---------- footer ---------- */
+  footer {
+    padding: 36px 0;
+    color: var(--ink-faint);
+    font-size: 13px;
+  }
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .footer-inner a { color: var(--ink-muted); }
+
+  /* ---------- helpers ---------- */
+  .placeholder-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand">CHRISTIAN<span class="dot">.</span></a>
+    <div class="nav-links">
+      <a href="#work" class="nav-link-hide">Work</a>
+      <a href="#experience" class="nav-link-hide">Experience</a>
+      <a href="#skills" class="nav-link-hide">Skills</a>
+      <a href="#contact" class="nav-cta">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container">
+    <div class="eyebrow">Audio Engineer / Music Producer</div>
+    <h1>Christian — building records that <span class="accent">translate the room</span>.</h1>
+    <p class="lede">6+ years engineering records in Tampa and Atlanta. Specialized in tracking, mixing, and mastering for independent artists, with 1M+ streams on my own catalog and 100+ artists engineered across the southeast.</p>
+    <div class="meta-row">
+      <span>Tampa, FL</span><span class="sep">·</span><span>Atlanta, GA</span><span class="sep">·</span><span>Available for freelance &amp;amp; full-time</span>
+    </div>
+    <div class="hero-cta">
+      <a href="mailto:hello@example.com" class="btn primary">Contact Christian</a>
+      <a href="#work" class="btn">Listen to work</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="stats">
+      <div class="stat">
+        <div class="num">1M+</div>
+        <div class="label">Independent Streams</div>
+      </div>
+      <div class="stat">
+        <div class="num">100+</div>
+        <div class="label">Artists Engineered</div>
+      </div>
+      <div class="stat">
+        <div class="num">6+</div>
+        <div class="label">Years Pro Studio</div>
+      </div>
+  </div>
+</div>
+
+<section class="block" id="work">
+  <div class="container">
+    <div class="section-head">
+      <span class="num">01 /</span>
+      <h2>Selected Work</h2>
+    </div>
+
+    <div class="work-grid">
+      <article class="work-card">
+        <div class="work-art"><span class="placeholder-label">Mix · Before/After</span></div>
+        <div class="work-body">
+          <h3 class="work-title">Independent R&amp;B Single <span class="placeholder-tag">Placeholder</span></h3>
+          <div class="work-meta">Mix · Master</div>
+          <p>Full mix and master for an independent R&amp;B single. Stems, references, and final WAV/MP3 will be embedded here.</p>
+          <div class="audio-slot">▢ Audio embed — to be added</div>
+        </div>
+      </article>
+      <article class="work-card">
+        <div class="work-art"><span class="placeholder-label">Live Recording</span></div>
+        <div class="work-body">
+          <h3 class="work-title">Church Event — Live Mix <span class="placeholder-tag">Placeholder</span></h3>
+          <div class="work-meta">Live FOH · Recording</div>
+          <p>Multi-track live recording and FOH mix from a church event. Multitrack session and reference mix will be embedded here.</p>
+          <div class="audio-slot">▢ Audio embed — to be added</div>
+        </div>
+      </article>
+      <article class="work-card">
+        <div class="work-art"><span class="placeholder-label">Hip-Hop Production</span></div>
+        <div class="work-body">
+          <h3 class="work-title">Hip-Hop EP — Production + Mix <span class="placeholder-tag">Placeholder</span></h3>
+          <div class="work-meta">Production · Tracking · Mix</div>
+          <p>Original production, tracking, and mix for a multi-track hip-hop project. Full EP stream will be embedded here.</p>
+          <div class="audio-slot">▢ Audio embed — to be added</div>
+        </div>
+      </article>
+      <article class="work-card">
+        <div class="work-art"><span class="placeholder-label">Vocal Production</span></div>
+        <div class="work-body">
+          <h3 class="work-title">Vocal Production Demo Reel <span class="placeholder-tag">Placeholder</span></h3>
+          <div class="work-meta">Editing · Tuning · Comping</div>
+          <p>Composite reel of vocal editing, tuning, and comping work across multiple artists and sessions.</p>
+          <div class="audio-slot">▢ Audio embed — to be added</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="experience">
+  <div class="container">
+    <div class="section-head">
+      <span class="num">02 /</span>
+      <h2>Experience</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-when">2022 — Present<br/>2+ years</div>
+        <div class="timeline-where">
+          <h3 class="timeline-role">Head Engineer</h3>
+          <div class="timeline-org">Studios in Tampa, FL &amp; Atlanta, GA <span class="accent-text">Tampa, FL &amp; Atlanta, GA</span></div>
+          <ul class="timeline-bullets"><li>Oversaw full studio workflow: session execution, client communication, and equipment upkeep.</li><li>Directed the mix/master pipeline for independent releases across multiple genres.</li><li>Mentored assistant engineers and managed session scheduling.</li></ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-when">2018 — 2022<br/>4 years</div>
+        <div class="timeline-where">
+          <h3 class="timeline-role">Assistant Engineer</h3>
+          <div class="timeline-org">Multiple studios · FL &amp; GA <span class="accent-text">FL &amp; GA</span></div>
+          <ul class="timeline-bullets"><li>Supported senior engineers on tracking, editing, and mixing sessions.</li><li>Streamlined studio workflows and maintained technical readiness across sessions.</li><li>Developed core competency in mic placement, signal flow, and patchbay routing.</li></ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-when">Ongoing</div>
+        <div class="timeline-where">
+          <h3 class="timeline-role">Independent Artist &amp; Engineer</h3>
+          <div class="timeline-org">1M+ total streams across platforms <span class="accent-text">1M+ total streams across platforms</span></div>
+          <ul class="timeline-bullets"><li>Produced, recorded, mixed, and mastered all original releases end-to-end.</li></ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-when">Selected</div>
+        <div class="timeline-where">
+          <h3 class="timeline-role">Collaborations &amp; Live</h3>
+          <div class="timeline-org">Industry credits &amp; live event engineering</div>
+          <ul class="timeline-bullets"><li>Worked alongside DJ Waffles and Tasha Page-Lockhart.</li><li>Maintained relationships with label A&amp;Rs and artist managers.</li><li>Mixed concerts, open mics, and church events; managed setup, teardown, and on-site troubleshooting.</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="skills">
+  <div class="container">
+    <div class="section-head">
+      <span class="num">03 /</span>
+      <h2>Tools &amp; Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>DAWs</h3>
+        <p>Logic Pro, Pro Tools — recording, editing, mixing, mastering workflows, template and routing design.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Production</h3>
+        <p>End-to-end record production: arrangement, tracking, comping, tuning, mix, and master. Comfortable across R&amp;B, hip-hop, gospel, and live band formats.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Live</h3>
+        <p>FOH and monitor mixing for concerts, open mics, and church events. Signal routing, equipment setup/teardown, and on-site troubleshooting.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Studio Ops</h3>
+        <p>Acoustic design input, studio layout planning, and equipment budgeting. Workflow optimization and session documentation.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Video / Visuals</h3>
+        <p>Final Cut Pro and Adobe Photoshop for visual content, cover art, and supporting media.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Hardware</h3>
+        <p>Industry-standard outboard, plugin chains, monitoring environments. Specific gear list to be added.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="num">04 /</span>
+      <h2>Get in touch</h2>
+    </div>
+
+    <div class="contact-block">
+      <div>
+        <h3>Currently available for freelance and full-time engineering roles.</h3>
+        <p>For session inquiries, mix/master projects, or full-time opportunities, reach out directly. Replies usually within 24 hours.</p>
+        <a href="mailto:hello@example.com" class="btn primary">Email Christian</a>
+      </div>
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:hello@example.com" >
+          <span class="label">Email</span>
+          <span class="value">hello@example.com</span>
+        </a>
+        <a class="contact-link" href="#" >
+          <span class="label">Spotify</span>
+          <span class="value">Artist profile → <span class="placeholder-tag">Placeholder</span></span>
+        </a>
+        <a class="contact-link" href="#" >
+          <span class="label">SoundCloud</span>
+          <span class="value">Tracks & mixes → <span class="placeholder-tag">Placeholder</span></span>
+        </a>
+        <a class="contact-link" href="#" >
+          <span class="label">LinkedIn</span>
+          <span class="value">Connect → <span class="placeholder-tag">Placeholder</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="yr"></span> Christian. All rights reserved.</div>
+    <div>Built as a portfolio template — content to be filled in.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
